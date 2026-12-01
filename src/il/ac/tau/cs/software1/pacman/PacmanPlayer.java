@@ -54,7 +54,7 @@ public class PacmanPlayer extends PacmanGameObject {
 			if (currWeight+bonus.getWeight() <= maxWeight)
 			{
 				Vector2 teleportPosition=inventoryComponent.getInventoryPosition();
-				bonus.teleport((int)teleportPosition.x,(int)teleportPosition.y);
+				bonus.getTransformComponent().position=inventoryComponent.getInventoryPosition();
 
 				Collectible collectible = (Collectible) other;
 				inventoryComponent.getInventory().collect(collectible);
