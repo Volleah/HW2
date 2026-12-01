@@ -58,7 +58,7 @@ public class PacmanPlayer extends PacmanGameObject {
 
 				Collectible collectible = (Collectible) other;
 				inventoryComponent.getInventory().collect(collectible);
-				score+=bonus.getPrice();
+				addScore(bonus.bonusScore);
 			}
 		}
 	}
