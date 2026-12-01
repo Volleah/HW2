@@ -34,7 +34,7 @@ public class NaiveInventory implements Inventory {
 		}
 		else
 		{
-			collectibles[storedItems]=collectible;
+			collectibles[storedItems-1]=collectible;
 		}
 	}
 
