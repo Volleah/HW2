@@ -29,13 +29,9 @@ public class NaiveInventory implements Inventory {
 			{
 				newCollectibles[i]=collectibles[i];
 			}
-			newCollectibles[storedItems-1]=collectible;
 			collectibles=newCollectibles;
 		}
-		else
-		{
-			collectibles[storedItems-1]=collectible;
-		}
+		collectibles[storedItems-1]=collectible;
 	}
 
 	@Override
