@@ -29,7 +29,7 @@ public class NaiveInventory implements Inventory {
 			{
 				newCollectibles[i]=collectibles[i];
 			}
-			newCollectibles[len]=collectible;
+			newCollectibles[storedItems-1]=collectible;
 			collectibles=newCollectibles;
 		}
 		else
@@ -40,8 +40,8 @@ public class NaiveInventory implements Inventory {
 
 	@Override
 	public float getTotalWeight() {
-		float totalWeight=0.f;
-		for (int i=0;i<storedItems;i++)
+		float totalWeight=0;
+		for (int i=0;i<=storedItems;i++)
 		{
 			totalWeight+=collectibles[i].getWeight();
 		}

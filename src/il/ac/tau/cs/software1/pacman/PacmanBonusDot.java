@@ -4,8 +4,8 @@ import il.ac.tau.cs.software1.components.*;
 
 public class PacmanBonusDot extends PacmanBonus {
 
-	private static final float DOT_WEIGHT = 1.f;
-	private static final float DOT_PRICE = 12.f;
+	private static final float DOT_WEIGHT = 1;
+	private static final float DOT_PRICE = 12;
 
 	public PacmanBonusDot(PacmanGridComponent initialPosition) {
 		super(initialPosition);
