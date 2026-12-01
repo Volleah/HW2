@@ -8,9 +8,9 @@ public class NaiveInventory implements Inventory {
 	private static final int INITIAL_CAPACITY = 100;
 
 	// TODO: add the fields:
-	Collectible[] collectibles;
+	private Collectible[] collectibles;
 	//       - an array of Collectibles (it may be larger than the number of items actually stored)
-	int storedItems;
+	private int storedItems;
 	//       - an int that counts how many items are actually stored
 
 	public NaiveInventory() {
